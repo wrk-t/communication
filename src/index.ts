@@ -28,6 +28,12 @@ export {
 } from "./receipts";
 export { FakeSmsProvider, type IRecordedSms } from "./sms/fake.provider";
 export {
+	FarazSmsProvider,
+	type IFarazSmsConfig,
+	type IFarazSmsPatternInput,
+	normalizeFarazSmsErrorCode,
+} from "./sms/farazsms.provider";
+export {
 	type IKavenegarConfig,
 	KavenegarSmsProvider,
 	normalizeKavenegarErrorCode,
@@ -36,4 +42,8 @@ export {
 	normalizeSmsRecipient,
 	SmsChannel,
 } from "./sms/sms.channel";
+export {
+	createSmsProvider,
+	type SmsProviderConfig,
+} from "./sms/sms.factory";
 export { UnconfiguredSmsProvider } from "./sms/unconfigured.provider";

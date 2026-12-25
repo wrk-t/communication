@@ -24,6 +24,8 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
     "clean": "rm -rf dist",
     "format": "npx @biomejs/biome format --write .",
     "lint": "npx @biomejs/biome lint --write .",
@@ -46,6 +48,7 @@
     "@types/nodemailer": "^6.4.17",
     "lefthook": "^1.11.13",
     "reflect-metadata": "^0.2.2",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   },
   "keywords": [

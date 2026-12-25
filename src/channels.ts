@@ -59,7 +59,7 @@ export interface OutboundMessage {
 }
 
 export interface SendResult {
-	/** Which implementation handled it: `smtp`, `kavenegar`, … */
+	/** Which implementation handled it: `smtp`, `kavenegar`, `farazsms`, … */
 	provider: string;
 	/** The provider's own id for the message, when it returns one. */
 	providerMessageId?: string | null;

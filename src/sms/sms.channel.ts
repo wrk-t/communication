@@ -31,7 +31,7 @@ export class SmsChannel implements OutboundChannel {
 
 	constructor(private readonly sms: SmsProvider) {}
 
-	/** The provider's stable name (`kavenegar`, `fake-sms`, …). */
+	/** The provider's stable name (`kavenegar`, `farazsms`, `fake-sms`, …). */
 	get provider(): string {
 		return this.sms.name;
 	}
